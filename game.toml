@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "King of Fighters '95, The"
+id = "SCES-00562"
+players = 1
+exe = "disc/SCES_005.62"
+disc = "disc/King of Fighters '95, The (Europe).cue"
+discs = ["disc/King of Fighters '95, The (Europe).cue"]
+disc_serials = ["SCES-00562"]
+load_address = "0x80010000"
+entry_pc = "0x8001B884"
+text_size = "0x0000D800"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "King of Fighters '95, The (Europe) (Track 1).bin"
+cue_name = "King of Fighters '95, The (Europe).cue"
+boot_exe = "SCES_005.62"
+known_sizes = [71136240]
+known_md5 = [
+  "6660066953e40d63441ca0a124faaba7",
+]
+known_sha1 = [
+  "d5c27b03b277a76f8458dbd235f477ed049093ab",
+]
+known_crc32 = [
+  "d0afa80c",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH5552.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "King of Fighters '95, The Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 42
+required_disc_fp = "c5a18c96733ff994311f5cf81c07c9a9d4599f2d87d2e0df3fa1c2b77ce1e6b7"

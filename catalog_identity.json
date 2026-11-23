@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "King of Fighters '95, The",
+    "id": "SCES-00562",
+    "boot_exe": "SCES_005.62"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "Europe",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "King of Fighters '95, The (Europe).cue",
+    "bin_name": "King of Fighters '95, The (Europe) (Track 1).bin",
+    "track_counts": [
+      42
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 71136240,
+      "md5": "6660066953e40d63441ca0a124faaba7",
+      "sha1": "d5c27b03b277a76f8458dbd235f477ed049093ab",
+      "crc32": "d0afa80c"
+    },
+    "disc_fp": "c5a18c96733ff994311f5cf81c07c9a9d4599f2d87d2e0df3fa1c2b77ce1e6b7"
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x8001B884",
+    "text_size": "0x0000D800",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 139,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}
